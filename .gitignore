@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Buildozer / Android
+.buildozer/
+bin/
+*.apk
+*.aab
+
+# Base de datos local
+data/*.db
